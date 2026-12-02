@@ -1,0 +1,33 @@
+# Dataset
+data/
+Videos/
+*.avi
+FileList.csv
+VolumeTracings.csv
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Training outputs
+checkpoints/
+outputs/
+*.log
+
+# Private credentials
+.env
+.env.*
+echonet.cfg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
