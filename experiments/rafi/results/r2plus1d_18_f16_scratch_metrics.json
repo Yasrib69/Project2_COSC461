@@ -1,0 +1,12 @@
+{
+  "run": "r2plus1d_18_f16_scratch",
+  "model": "r2plus1d_18",
+  "frames": 16,
+  "pretrained": false,
+  "epochs": 5,
+  "best_val_mae": 6.02702522277832,
+  "test_loss": 72.84481878736193,
+  "test_mae": 6.2739787101745605,
+  "test_rmse": 8.534917831420898,
+  "test_r2": 0.5126219689846039
+}

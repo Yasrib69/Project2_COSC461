@@ -1,0 +1,12 @@
+data/
+.venv/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.avi
+FileList.csv
+VolumeTracings.csv
+test_predictions.csv
+*.log
+.DS_Store
