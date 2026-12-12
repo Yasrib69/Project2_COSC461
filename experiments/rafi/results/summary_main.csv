@@ -1,0 +1,6 @@
+run,model,frames,pretrained,epochs,test_mae,test_rmse,test_r2
+r2plus1d_18_f16_scratch,r2plus1d_18,16,False,5,6.274,8.535,0.513
+r2plus1d_18_f8_pre,r2plus1d_18,8,True,5,6.245,8.435,0.524
+r2plus1d_18_f16_pre,r2plus1d_18,16,True,5,5.001,6.951,0.677
+r2plus1d_18_f32_pre,r2plus1d_18,32,True,5,4.516,6.028,0.757
+resnet18_f1_pre,resnet18,1,True,5,7.151,9.96,0.336

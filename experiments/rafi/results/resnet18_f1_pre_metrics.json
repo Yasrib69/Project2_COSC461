@@ -1,0 +1,12 @@
+{
+  "run": "resnet18_f1_pre",
+  "model": "resnet18",
+  "frames": 1,
+  "pretrained": true,
+  "epochs": 5,
+  "best_val_mae": 7.040478706359863,
+  "test_loss": 99.19764173562955,
+  "test_mae": 7.151127815246582,
+  "test_rmse": 9.95980167388916,
+  "test_r2": 0.33630484342575073
+}

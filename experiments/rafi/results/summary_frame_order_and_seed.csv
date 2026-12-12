@@ -1,0 +1,5 @@
+run,model,frames,pretrained,epochs,test_mae,test_rmse,test_r2
+r2plus1d_18_f16_pre,r2plus1d_18,16,True,5,5.022,6.831,0.688
+r2plus1d_18_f16_pre_repeat,r2plus1d_18,16,True,5,7.348,9.773,0.361
+r2plus1d_18_f16_pre_s7,r2plus1d_18,16,True,5,5.171,7.149,0.658
+r2plus1d_18_f16_pre_shuffled,r2plus1d_18,16,True,5,5.608,7.681,0.605

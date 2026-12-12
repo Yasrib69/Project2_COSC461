@@ -1,0 +1,12 @@
+{
+  "run": "r2plus1d_18_f8_pre",
+  "model": "r2plus1d_18",
+  "frames": 8,
+  "pretrained": true,
+  "epochs": 5,
+  "best_val_mae": 6.117656707763672,
+  "test_loss": 71.14783741257203,
+  "test_mae": 6.24503755569458,
+  "test_rmse": 8.434917449951172,
+  "test_r2": 0.5239758193492889
+}
