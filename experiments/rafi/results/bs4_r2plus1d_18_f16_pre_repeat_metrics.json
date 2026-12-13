@@ -1,0 +1,14 @@
+{
+  "run": "r2plus1d_18_f16_pre_repeat",
+  "model": "r2plus1d_18",
+  "frames": 16,
+  "pretrained": true,
+  "epochs": 5,
+  "frame_mode": "repeat",
+  "seed": 42,
+  "best_val_mae": 7.327328681945801,
+  "test_loss": 95.51089821369646,
+  "test_mae": 7.348392486572266,
+  "test_rmse": 9.772967338562012,
+  "test_r2": 0.36097151041030884
+}
